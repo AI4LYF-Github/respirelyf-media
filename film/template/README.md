@@ -10,4 +10,5 @@ Made from the RespireLYF film template ([guide](https://github.com/AI4LYF-Github
 | `npm run typecheck` | Type-check |
 
 Where things are: `src/film/beats.ts` (the timing), `src/film/scenes/` (the story), `src/film/kit/` (brand pieces:
-reveal, headline, watermark, end card), `src/film/cuts/` (the versions), `src/film/tokens.ts` (type and colours).
+reveal, headline, watermark, end card), `src/film/devices/` (the 3D iPhone and watch, the house kit),
+`src/film/cuts/` (the versions), `src/film/tokens.ts` (type and colours).
